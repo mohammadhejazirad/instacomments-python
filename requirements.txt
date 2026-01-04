@@ -1,0 +1,6 @@
+requests
+tqdm
+python-dotenv
+urllib3>=1.26
+
+browsercookie
