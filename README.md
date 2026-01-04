@@ -21,6 +21,8 @@
 <br />
 <br />
 
+main repository [click](https://github.com/AMINE1921/instacomments)
+
 ## InstaComments: Instagram Comment Scraper
 
 A simple, robust Python script to fetch parent comments (and optionally replies) from an Instagram Reel or Post using your session cookies. Output can be JSON, CSV, or TXT.
